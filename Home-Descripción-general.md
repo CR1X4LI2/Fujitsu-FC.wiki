@@ -3,7 +3,7 @@ Welcome to the Fujitsu-FC wiki!
 
 **Resumen ejecutivo**
 
-FoodFlash es una plataforma híbrida (app móvil iOS/Android + web) de delivery de comida que busca optimizar tiempos y reducir costos mediante la agrupación inteligente de pedidos, entregas rápidas y rutado asistido por inteligencia artificial. También incluye filtros nutricionales avanzados, opciones de sostenibilidad y un sistema de recompensas para fidelizar clientes.
+RoadRunner es una plataforma híbrida (app móvil iOS/Android + web) de delivery de comida que busca optimizar tiempos y reducir costos mediante la agrupación inteligente de pedidos, entregas rápidas y rutado asistido por inteligencia artificial. También incluye filtros nutricionales avanzados, opciones de sostenibilidad y un sistema de recompensas para fidelizar clientes.
 
 ---
 
